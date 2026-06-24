@@ -1,0 +1,59 @@
+{
+  "Kính & Gương": {
+    "tag": "GLASS ENGINEERING",
+    "title": "Kỹ nghệ gương kính nghệ thuật đỉnh cao",
+    "story": "Dòng gương kính nghệ thuật của LUXGLASS đại diện cho đỉnh cao chế tác vật liệu phẳng đương đại. Phôi gương Bỉ AGC nhập khẩu được tráng bạc 8 lớp tinh khiết mang lại chiều sâu phản chiếu chân thực, sâu thẳm và chống ẩm mốc vượt trội theo thời gian trong mọi môi trường.",
+    "highlights": [
+      {
+        "title": "Phôi gương AGC Bỉ 8 lớp",
+        "desc": "Tráng bạc 8 lớp tinh khiết không chứa đồng, cho độ phản chiếu chân thực 100%, chống ố mốc và méo hình tuyệt đối."
+      },
+      {
+        "title": "Công nghệ mài vát CNC nghệ thuật",
+        "desc": "Các đường mài quả trám, mài vát tay bởi nghệ nhân tạo ra hiệu ứng lăng kính khúc xạ ánh sáng vô cùng lộng lẫy và huyền ảo."
+      },
+      {
+        "title": "Giải pháp lắp đặt tiệm cận 0mm",
+        "desc": "Sử dụng keo kết cấu chuyên dụng Dow Corning nhập khẩu Mỹ kết hợp máy cân bằng laser CNC đảm bảo độ phẳng và an toàn vĩnh viễn."
+      }
+    ]
+  },
+  "Nội thất": {
+    "tag": "FURNITURE ARCHITECTURE",
+    "title": "Ngôn ngữ thiết kế & kỹ nghệ chế tác",
+    "story": "Mỗi sản phẩm nội thất từ LUXGLASS HOME không chỉ là vật dụng trưng bày, mà là một thực thể nghệ thuật sống động trong không gian của bạn. Được may đo riêng biệt để tôn vinh cá tính gia chủ, sản phẩm là sự kết tinh giữa công nghệ cơ khí CNC chính xác và bàn tay tài hoa của những nghệ nhân giàu kinh nghiệm.",
+    "highlights": [
+      {
+        "title": "Chế tác thủ công độc bản",
+        "desc": "Từng đường vân gỗ, góc mài kính đều được hoàn thiện thủ công tỉ mỉ, đảm bảo mỗi sản phẩm bàn giao là một phiên bản độc nhất vô nhị."
+      },
+      {
+        "title": "Vật liệu tuyển chọn thượng hạng",
+        "desc": "Sử dụng gỗ tự nhiên nhập khẩu, kính siêu trong cường lực và inox mạ titan PVD cao cấp nhất, mang lại độ bền bỉ vĩnh cửu cùng thời gian."
+      },
+      {
+        "title": "Tối ưu hóa công năng nghệ thuật",
+        "desc": "Thiết kế bất đối xứng mỏng nhẹ giúp giải phóng không gian, tối ưu hóa luồng đi của ánh sáng tự nhiên và nâng tầm sự sang trọng."
+      }
+    ]
+  },
+  "Vật liệu thô": {
+    "tag": "RAW MATERIALS",
+    "title": "Vật liệu thô cao cấp chính hãng",
+    "story": "Nguồn nguyên vật liệu phôi thô tuyển chọn nghiêm ngặt từ các tập đoàn hàng đầu thế giới như AGC, Saint-Gobain, Pilkington. Đảm bảo phôi kính đạt độ truyền sáng tối đa, không lẫn bọt khí và tạp chất, đáp ứng tiêu chuẩn gia công cường lực tôi nhiệt khắc nghiệt nhất.",
+    "highlights": [
+      {
+        "title": "Độ thuần khiết 99.9%",
+        "desc": "Phôi kính siêu trong không chứa sắt tạp chất, loại bỏ hoàn toàn ánh xanh rìa kính truyền thống."
+      },
+      {
+        "title": "Đạt chuẩn an toàn quốc tế",
+        "desc": "Khả năng chịu nhiệt độ chênh lệch lên tới 250 độ C và chịu va đập cơ học cấp độ cao."
+      },
+      {
+        "title": "Đầy đủ chứng chỉ CO/CQ",
+        "desc": "Bảo chứng nguồn gốc xuất xứ rõ ràng và các thông số kỹ thuật được kiểm định chặt chẽ."
+      }
+    ]
+  }
+}

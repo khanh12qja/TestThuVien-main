@@ -1,0 +1,62 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Product {
+  id          Int      @id @default(autoincrement())
+  name        String
+  category    String
+  specs       String
+  image       String?
+  price       String?
+  description String?
+  details     String?
+  leads       Lead[]
+  createdAt   DateTime @default(now())
+}
+
+model Article {
+  id                 Int      @id @default(autoincrement())
+  title              String
+  category           String
+  readTime           String
+  image              String?
+  subtitle           String?
+  summary            String?
+  content            String   // Lưu trữ mảng các đoạn văn dưới dạng JSON String
+  dropCap            String?  // Chữ cái đầu dòng nghệ thuật
+  quote              String?  // Câu trích dẫn nghệ thuật nổi bật
+  recommendedProduct String?  // Lưu trữ sản phẩm đề xuất dưới dạng JSON String
+  createdAt          DateTime @default(now())
+}
+
+model Project {
+  id          Int      @id @default(autoincrement())
+  title       String
+  category    String
+  client      String
+  location    String
+  year        String
+  specs       String
+  description String
+  image       String
+  gallery     String   // Lưu trữ mảng các ảnh thực tế dưới dạng JSON String
+  beforeImage String?  // Ảnh trước thi công (cho tính năng Before/After slider)
+  afterImage  String?  // Ảnh sau thi công (cho tính năng Before/After slider)
+  createdAt   DateTime @default(now())
+}
+
+model Lead {
+  id          Int      @id @default(autoincrement())
+  name        String
+  phone       String
+  projectType String
+  productId   Int?
+  product     Product? @relation(fields: [productId], references: [id])
+  createdAt   DateTime @default(now())
+}

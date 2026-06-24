@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #0a0a0a; 
+  --color-brand-accent: #00C2E0;  /* Màu Cyan gốc từ Logo */
+  --color-brand-accent-dark: #008BA1; /* Màu Cyan đậm hơn để dùng cho text trên nền trắng */
+  --color-brand-muted: #f4f4f4;   
+  
+  --font-sans: "Inter", var(--font-geist-sans), sans-serif;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer base {
+  h1, h2, h3, h4 {
+    @apply font-bold tracking-tighter text-brand-primary;
+  }
+}
+
+.glass-header {
+  @apply backdrop-blur-lg bg-white/90 border-b border-slate-100 sticky top-0 z-50;
+}
+
+.btn-brand {
+  /* Đổi chữ thành màu Đen để tăng độ tương phản trên nền Cyan */
+  @apply bg-brand-accent text-brand-primary px-8 py-4 rounded-none font-black uppercase tracking-[0.2em] text-[10px] transition-all hover:bg-brand-primary hover:text-white active:scale-95 shadow-[0_10px_20px_rgba(0,194,224,0.2)];
+}
+
+.btn-outline {
+  @apply border-2 border-brand-primary text-brand-primary px-8 py-4 rounded-none font-black uppercase tracking-[0.2em] text-[10px] transition-all hover:bg-brand-primary hover:text-white;
+}
+
+/* Lớp chữ Cyan đậm dành cho nền trắng */
+.text-cyan-readable {
+  @apply text-[#008BA1];
+}
+
+.text-cyan-logo {
+  @apply text-brand-accent;
+}
+
+/* Custom premium keyframe animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleUp {
+  from { transform: scale(0.97); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slowZoom {
+  from { transform: scale(1.02); }
+  to { transform: scale(1.06); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scale-up {
+  animation: scaleUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slow-zoom {
+  animation: slowZoom 20s ease-in-out infinite alternate;
+}
+
+/* Hide scrollbar utility */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
